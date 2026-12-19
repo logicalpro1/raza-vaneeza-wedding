@@ -1,0 +1,324 @@
+@import url("common.css");
+@import url("animation.css");
+
+html {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+.with-scrollbar {
+    scrollbar-width: auto !important;
+    -ms-overflow-style: auto !important;
+}
+
+.font-esthetic {
+    font-family: 'Alex Brush', cursive !important;
+}
+
+.font-arabic {
+    font-family: 'Noto Naskh Arabic', serif !important;
+}
+
+.img-center-crop {
+    width: 13rem;
+    height: 13rem;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+html[data-bs-theme="dark"] .btn-transparent {
+    background-color: rgba(var(--bs-dark-rgb), 0.5) !important;
+    backdrop-filter: blur(0.5rem);
+}
+
+html[data-bs-theme="light"] .btn-transparent {
+    background-color: rgba(var(--bs-light-rgb), 0.5) !important;
+    backdrop-filter: blur(0.5rem);
+}
+
+.loading-page {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1056;
+}
+
+html[data-bs-theme="light"] .color-theme-svg {
+    color: rgb(255, 255, 255);
+    background-color: var(--bs-light);
+}
+
+html[data-bs-theme="dark"] .color-theme-svg {
+    color: rgb(0, 0, 0);
+    background-color: var(--bs-dark);
+}
+
+html[data-bs-theme="light"] .bg-light-dark {
+    background-color: rgb(var(--bs-light-rgb));
+}
+
+html[data-bs-theme="dark"] .bg-light-dark {
+    background-color: rgb(var(--bs-dark-rgb));
+}
+
+html[data-bs-theme="light"] .bg-white-black {
+    background-color: rgb(var(--bs-white-rgb));
+}
+
+html[data-bs-theme="dark"] .bg-white-black {
+    background-color: rgb(var(--bs-black-rgb));
+}
+
+.bg-cover-home {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    mask-image: linear-gradient(0.5turn, transparent, black 40%, black 60%, transparent);
+}
+
+.width-loading {
+    width: 25%;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+@media screen and (max-width: 992px) {
+    .width-loading {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .width-loading {
+        width: 75%;
+    }
+}
+
+svg {
+    display: block;
+    line-height: 0;
+    shape-rendering: geometricPrecision;
+    backface-visibility: hidden;
+}
+
+.svg-wrapper {
+    overflow: hidden !important;
+    transform: translateZ(0) !important;
+}
+
+.no-gap-bottom {
+    margin-bottom: -0.75rem !important;
+}
+/* ===================================================================
+   Wedding theme: navy, ivory & antique gold (matches the invitation card)
+   Edit the colours here to restyle the whole invitation.
+   =================================================================== */
+html[data-bs-theme="light"],
+html[data-bs-theme] .paper {
+    --wd-bg: 253, 244, 231;        /* ivory, same as the floral artwork */
+    --wd-bg-alt: 249, 236, 216;    /* champagne                         */
+    --wd-card: 255, 252, 246;
+    --wd-script: 11, 31, 75;       /* names and headings                */
+    --wd-accent: 11, 31, 75;       /* navy                              */
+    --wd-gold: 154, 107, 29;       /* antique gold                      */
+    --wd-line: 190, 146, 60;
+    --wd-text: 27, 38, 66;
+}
+
+html[data-bs-theme="dark"],
+html[data-bs-theme] .navy {
+    --wd-bg: 8, 22, 52;
+    --wd-bg-alt: 13, 32, 80;
+    --wd-card: 16, 38, 88;
+    --wd-script: 238, 211, 148;
+    --wd-accent: 238, 211, 148;
+    --wd-gold: 226, 190, 112;
+    --wd-line: 217, 183, 101;
+    --wd-text: 247, 238, 222;
+}
+
+html[data-bs-theme] body {
+    --bs-body-color: rgb(var(--wd-text));
+    --bs-body-bg: rgb(var(--wd-bg));
+    font-family: 'Playfair Display', serif !important;
+    font-feature-settings: "lnum";
+    color: rgb(var(--wd-text));
+    background-color: rgb(var(--wd-bg));
+}
+
+html[data-bs-theme] .paper,
+html[data-bs-theme] .navy,
+html[data-bs-theme] .bg-white-black,
+html[data-bs-theme] .bg-light-dark {
+    color: rgb(var(--wd-text));
+    background-color: rgb(var(--wd-bg)) !important;
+}
+
+html[data-bs-theme] .bg-light-dark {
+    background-color: rgb(var(--wd-bg-alt)) !important;
+}
+
+/* navy bands: fine gold lattice, gold rules top and bottom */
+html[data-bs-theme] .navy {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 3L53 28L28 53L3 28Z M28 15L41 28L28 41L15 28Z' fill='none' stroke='%23d9b765' stroke-opacity='.1'/%3E%3C/svg%3E");
+    border-block: 1px solid rgb(var(--wd-line));
+    box-shadow: inset 0 5px 0 rgb(var(--wd-bg)), inset 0 6px 0 rgba(var(--wd-line), 0.6), inset 0 -5px 0 rgb(var(--wd-bg)), inset 0 -6px 0 rgba(var(--wd-line), 0.6);
+    padding-block: 2rem !important;
+}
+
+.font-esthetic {
+    color: rgb(var(--wd-script));
+    font-weight: 400 !important;
+    line-height: 1.15;
+}
+
+.font-arabic,
+html[data-bs-theme] .text-accent {
+    color: rgb(var(--wd-gold)) !important;
+}
+
+html[data-bs-theme] .paper .text-secondary {
+    color: rgba(var(--wd-text), 0.75) !important;
+}
+
+.border-gold {
+    border-color: rgb(var(--wd-line)) !important;
+}
+
+.letter-wide {
+    letter-spacing: 0.18em;
+}
+
+.ornament-line {
+    width: 8rem;
+    height: 14px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 14'%3E%3Cg fill='%23c49a45'%3E%3Cpath d='M0 7L50 6V8Z M128 7L78 6V8Z M64 0L71 7L64 14L57 7Z'/%3E%3Ccircle cx='53' cy='7' r='1.8'/%3E%3Ccircle cx='75' cy='7' r='1.8'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* floral corners and arch illustration */
+.floral {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+.floral-top-left { top: 0; left: 0; width: min(45%, 27rem); }
+.floral-top-right { top: 0; right: 0; width: min(45%, 28rem); }
+.floral-bottom-left { bottom: 0; left: 0; width: min(52%, 28.8rem); }
+.floral-bottom-right { bottom: 0; right: 0; width: min(34%, 20rem); }
+
+@media (min-width: 576px) {
+    .floral-top-left { width: min(30%, 48vh); }
+    .floral-top-right { width: min(32%, 50vh); }
+    .floral-bottom-left { width: min(33%, 52vh); }
+    .floral-bottom-right { width: min(22%, 34vh); }
+}
+
+.arch-art {
+    display: block;
+    width: min(82%, 21rem);
+    height: auto;
+    filter: drop-shadow(0 1rem 1.5rem rgba(11, 31, 75, 0.2));
+}
+
+.arch-art-desktop {
+    width: auto;
+    height: 58vh;
+    margin-inline: auto;
+}
+
+.welcome-names {
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.welcome-names span {
+    display: block;
+    font-size: 2.25rem;
+    color: rgb(var(--wd-gold));
+}
+
+/* cards */
+html[data-bs-theme] .bg-theme-auto {
+    position: relative;
+    color: rgb(var(--wd-text));
+    background-color: rgb(var(--wd-card)) !important;
+    border: 1px solid rgb(var(--wd-line));
+    box-shadow: 0 1rem 2rem -1rem rgba(11, 31, 75, 0.35) !important;
+}
+
+html[data-bs-theme] .bg-theme-auto::before {
+    content: "";
+    position: absolute;
+    inset: 0.4rem;
+    border: 1px solid rgba(var(--wd-line), 0.45);
+    border-radius: calc(var(--bs-border-radius-xl) - 0.3rem);
+    pointer-events: none;
+}
+
+/* countdown */
+#wedding-date .border-gold.rounded-pill {
+    --wd-text: 247, 238, 222;
+    color: rgb(var(--wd-text));
+    background: rgb(11, 31, 75);
+    border-radius: 0.75rem !important;
+    outline: 1px solid rgba(var(--wd-line), 0.6);
+    outline-offset: 3px;
+}
+
+#day,
+#hour,
+#minute,
+#second {
+    color: rgb(238, 211, 148);
+    font-weight: 600;
+}
+
+/* buttons */
+html[data-bs-theme] .btn-outline-auto {
+    --bs-btn-color: rgb(var(--wd-accent));
+    --bs-btn-border-color: rgb(var(--wd-line));
+    --bs-btn-hover-color: rgb(var(--wd-bg));
+    --bs-btn-hover-bg: rgb(var(--wd-accent));
+    --bs-btn-hover-border-color: rgb(var(--wd-accent));
+    --bs-btn-active-color: rgb(var(--wd-bg));
+    --bs-btn-active-bg: rgb(var(--wd-accent));
+    --bs-btn-active-border-color: rgb(var(--wd-accent));
+}
+
+#welcome .btn-outline-auto,
+#home .btn-outline-auto {
+    --bs-btn-color: rgb(247, 232, 198);
+    --bs-btn-bg: rgb(11, 31, 75);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: rgb(24, 52, 112);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: rgb(24, 52, 112);
+}
+
+.event-card .btn {
+    z-index: 1;
+}
+
+/* bottom menu */
+html[data-bs-theme] .navbar {
+    background-color: rgba(8, 22, 52, 0.95) !important;
+    border-top: 1px solid rgb(190, 146, 60) !important;
+}
+
+html[data-bs-theme] .nav-link {
+    color: rgba(247, 238, 222, 0.7);
+}
+
+html[data-bs-theme] .nav-link.active,
+html[data-bs-theme] .nav-link:hover {
+    color: rgb(238, 211, 148) !important;
+}
+
+.progress {
+    --bs-progress-bar-bg: rgb(var(--wd-line));
+}
